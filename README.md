@@ -1,1 +1,1 @@
-# -riscv_single_cycle_cpu
+https://www.edaplayground.com/x/sdWE
